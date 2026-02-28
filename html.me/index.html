@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIJANI ISMAIL- CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 210mm; /* A4 width */
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            min-height: 297mm; /* A4 height */
+        }
+        
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        .name {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            letter-spacing: 1px;
+            margin: 10px 0;
+        }
+        
+        .title {
+            font-size: 1.3rem;
+            color: #3498db;
+            margin: 15px 0;
+            font-weight: 600;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .link {
+            color: #2980b9;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        
+        .link:hover {
+            text-decoration: underline;
+        }
+        
+        .summary {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section-title {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 10px;
+        }
+        
+        .skill-category {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .skill-category h3 {
+            font-size: 1.1rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .skill-list {
+            list-style-type: none;
+        }
+        
+        .skill-list li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .skill-list li:before {
+            content: "●";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+        
+        .job {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .job:last-child {
+            border-bottom: none;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        
+        .job-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .company {
+            color: #3498db;
+            font-weight: 600;
+        }
+        
+        .job-duration {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+        
+        .job-details {
+            list-style-type: none;
+            margin-top: 10px;
+        }
+        
+        .job-details li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .job-details li:before {
+            content: "●";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+        
+        .education-item {
+            margin-bottom: 15px;
+        }
+        
+        .education-title {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .project {
+            margin-bottom: 15px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .project-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .project-description {
+            margin-bottom: 8px;
+        }
+        
+        .project-link {
+            color: #2980b9;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        @media print {
+            body {
+                box-shadow: none;
+                padding: 15px;
+            }
+            
+            .link, .project-link {
+                color: #2c3e50;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .name {
+                font-size: 2rem;
+            }
+            
+            .job-header {
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .skills-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="contact-info">
+            <span class="contact-item">Lagos, Nigeria</span>
+            <span class="contact-item">md_ceoteejay@yahoo.com</span>
+            <span class="contact-item">+2349011211655</span>
+        </div>
+        
+        <div class="name">TIJANI ISMAIL</div>
+        
+        <div class="links">
+            <a href="https://www.linkedin.com/in/samuel-nzubechi/" class="link" target="_blank">LinkedIn</a>
+            <a href="https://github.com/denzubechi" class="link" target="_blank">GitHub</a>
+            <a href="https://nzubechi.vercel.app" class="link" target="_blank">Portfolio</a>
+        </div>
+        
+        <div class="title">Software Engineer</div>
+        
+        <div class="summary">
+            Software Engineer with over 3 years of experience building responsive web applications using React and Next.js. 
+            Increased user engagement by 30% by implementing improved UI/UX. Experienced in guiding agile teams and 
+            implementing new digital solutions.
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Technologies and Languages</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Languages:</h3>
+                <ul class="skill-list">
+                    <li>HTML, CSS, JavaScript, TypeScript, Python</li>
+                    <li>Articles: <a href="https://dev.to/denzubechi" class="link" target="_blank">https://dev.to/denzubechi</a></li>
+                </ul>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Technologies:</h3>
+                <ul class="skill-list">
+                    <li>Node.js, React, Express.js, REST, Chakra, Tailwind CSS, Git, Webpack, JSON, Storybook, Next.js, Docker</li>
+                </ul>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Technical and Hard Skills:</h3>
+                <ul class="skill-list">
+                    <li>Team Leadership & Mentoring</li>
+                    <li>Performance Optimization</li>
+                    <li>Accessibility Standards & Implementation</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Work Experience</h2>
+        
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Lead Full-stack Engineer</div>
+                    <div class="company">Thinkshifts</div>
+                </div>
+                <div class="job-duration">June 2024 – Present | Remote, United Kingdom</div>
+            </div>
+            <ul class="job-details">
+                <li>Designed and managed databases for waveserve.io and Selfany.com, managing data efficiently for over 50,000 users onboarded to Selfany in five months.</li>
+                <li>Developed the admin panel and website for waveserve.io as a single-page application using React, which improved user interaction speed by 50% and increased customer satisfaction scores by 15%.</li>
+                <li>Built the core backend APIs for the Waveserve mobile app, ensuring seamless communication and high performance for mobile users.</li>
+            </ul>
+        </div>
+        
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Principal Frontend Engineer</div>
+                    <div class="company">AiTeacha</div>
+                </div>
+                <div class="job-duration">November 2024 – July 2025 | Remote, Nigeria</div>
+            </div>
+            <ul class="job-details">
+                <li>Spearheaded the core frontend development for aiteacha.com, directly contributing to a successful $100k funding round.</li>
+                <li>Led frontend development efforts that facilitated the onboarding of over 200,000 students and 19,000 teachers within the initial six months of launch.</li>
+                <li>Implemented a cutting-edge micro-frontend architecture, reducing deployment times by 50% and enabling seamless integration of new features across multiple product lines.</li>
+                <li>Automated testing with Jasmine and Karma, reducing manual testing by 40% and boosting code reliability and deployment frequency.</li>
+            </ul>
+        </div>
+        
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Frontend Engineer</div>
+                    <div class="company">Greatereredo</div>
+                </div>
+                <div class="job-duration">November 2023 – July 2024 | Remote, Nigeria</div>
+            </div>
+            <ul class="job-details">
+                <li>Identified and resolved the two biggest causes of app crashes by using tools such as Sentry, resulting in a more stable experience for 50,000+ daily active users.</li>
+                <li>Integrated a design system which reduced component development time by 30% and ensured 99% UI consistency.</li>
+                <li>Implemented an end-to-end testing suite (Cypress, Jest), increasing code coverage to 90% and decreasing production bugs by 30%.</li>
+            </ul>
+        </div>
+        
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Strategy Intern</div>
+                    <div class="company">Diffvelopment</div>
+                </div>
+                <div class="job-duration">June 2022 – September 2022 | Remote, Montclair, United States</div>
+            </div>
+            <ul class="job-details">
+                <li>Engineered an innovative prototype that processed data from 1,500 transactions, illustrating advanced analytical capabilities for the Diff Client, which resulted in increased interest for follow-up product development discussions.</li>
+                <li>Drove a 30% increase in student engagement by implementing creative marketing campaigns and leveraging social media platforms effectively.</li>
+                <li>Created strategic plans centered around building generational wealth, considering long-term financial goals and sustainability, and receiving positive feedback for the thoroughness and vision of the plans.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Education and Certifications</h2>
+        <div class="education-item">
+            <div class="education-title">B.Sc. Mechatronics Engineering</div>
+            <div>Federal University of Technology Owerri, Nigeria (1st Runner Up - Hack4Futo Hackathon)</div>
+        </div>
+        
+        <div class="education-item">
+            <div class="education-title">Holberton School Software Engineering</div>
+            <div>Specialization in Backend Development (March 2022 - March 2023)</div>
+        </div>
+        
+        <div class="education-item">
+            <div class="education-title">Nanodegree, Full Stack Development</div>
+            <div>Udacity, Emeryville, CA United States (Remote) - 2022</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Personal Projects</h2>
+        
+        <div class="project">
+            <div class="project-title">Vendio</div>
+            <div class="project-description">
+                An all in one platform for creators to accept crypto payments in stables on any chain, create web3 storefronts, 
+                payment links all from a custom link in bio.
+            </div>
+            <a href="https://tryvendio.vercel.app" class="project-link" target="_blank">https://tryvendio.vercel.app</a>
+        </div>
+        
+        <div class="project">
+            <div class="project-title">Portfolio</div>
+            <div class="project-description">
+                Built a personal portfolio using Next showcasing additional projects and details.
+            </div>
+            <a href="https://nzubechi.vercel.app" class="project-link" target="_blank">https://nzubechi.vercel.app</a>
+        </div>
+    </div>
+</body>
+</html>
